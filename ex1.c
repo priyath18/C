@@ -5,4 +5,4 @@ int main(){
     scanf("%f%f%f",&p,&r,&t);
     printf("%.2f",p*pow(1+r/100,t)-p);
     return 0;
-}
+}0
